@@ -1,0 +1,130 @@
+<!-- practice.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Practice Labs</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="red">Avigdor</span> CyberTech
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="/">Home</a></li>
+
+            <li><a href="/dashboard">Dashboard</a></li>
+
+            <li><a href="/learn">Learn</a></li>
+
+            <li><a href="/practice">Practice</a></li>
+
+            <li><a href="/compete">Compete</a></li>
+
+            <li><a href="/leaderboard">Leaderboard</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <h1>Hands-On Cyber Labs</h1>
+
+            <p>
+                Practice real-world ethical hacking in
+                interactive cyber security labs.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="/learn">
+
+                    <button class="start-btn">
+                        Start Labs
+                    </button>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="floating-card">
+
+                <h2>Active Labs</h2>
+
+                <div class="progress-box">
+
+                    <span>Web Exploitation</span>
+
+                    <div class="progress">
+                        <div class="progress-fill"></div>
+                    </div>
+
+                </div>
+
+                <div class="progress-box">
+
+                    <span>Network Security</span>
+
+                    <div class="progress">
+                        <div class="progress-fill second"></div>
+                    </div>
+
+                </div>
+
+                <div class="progress-box">
+
+                    <span>Linux Privilege Escalation</span>
+
+                    <div class="progress">
+                        <div class="progress-fill third"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Avigdor CyberTech</h2>
+
+        <p>
+            Modern Cyber Security Learning Platform
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

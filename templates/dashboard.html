@@ -1,0 +1,78 @@
+<!-- dashboard.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Avigdor CyberTech</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='dashboard.css') }}">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="red">Avigdor</span> CyberTech
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="/">Home</a></li>
+
+            <li><a href="/learn">Learn</a></li>
+
+            <li><a href="/practice">Practice</a></li>
+
+            <li><a href="/compete">Compete</a></li>
+
+            <li><a href="/leaderboard">Leaderboard</a></li>
+
+        </ul>
+
+    </nav>
+
+    <section class="dashboard-main">
+
+        <h1>Welcome Back, Hacker</h1>
+
+        <div class="dashboard-grid">
+
+            <div class="dashboard-card">
+                <h2>Current Rank</h2>
+                <p>Cyber Warrior</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>Completed Rooms</h2>
+                <p>42 Rooms</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>Total XP</h2>
+                <p>15,820 XP</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>Current Streak</h2>
+                <p>7 Days</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

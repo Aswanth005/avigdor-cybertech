@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Avigdor CyberTech</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="green">Avigdor</span> CyberTech
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="/">Home</a></li>
+
+            <li><a href="/dashboard">Dashboard</a></li>
+
+            <li><a href="/learn">Learn</a></li>
+
+            <li><a href="/practice">Practice</a></li>
+
+            <li><a href="/compete">Compete</a></li>
+
+            <li><a href="/leaderboard">Leaderboard</a></li>
+
+        </ul>
+
+        <div class="auth-buttons">
+
+            <a href="/login">
+                <button class="login-btn">Login</button>
+            </a>
+
+            <a href="/register">
+                <button class="premium-btn">Register</button>
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <h1>
+                Learn Cyber Security The Modern Way
+            </h1>
+
+            <p>
+
+                Avigdor CyberTech is a modern cyber security learning platform
+                where you can practice ethical hacking, web security,
+                digital forensics, SOC analysis, malware analysis,
+                Linux, networking and more.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="/learn">
+                    <button class="start-btn">
+                        Start Learning
+                    </button>
+                </a>
+
+                <a href="/practice">
+                    <button class="explore-btn">
+                        Explore Labs
+                    </button>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="floating-card">
+
+                <h2>Weekly Mission</h2>
+
+                <div class="progress-box">
+
+                    <span>Complete 10 Questions</span>
+
+                    <div class="progress">
+
+                        <div class="progress-fill"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="progress-box">
+
+                    <span>Complete 3 Labs</span>
+
+                    <div class="progress">
+
+                        <div class="progress-fill second"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="progress-box">
+
+                    <span>Reach 1000 XP</span>
+
+                    <div class="progress">
+
+                        <div class="progress-fill third"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+
+    <section class="features">
+
+        <h1>Why Choose Avigdor CyberTech?</h1>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                <h2>Hands-On Labs</h2>
+
+                <p>
+                    Practice cyber security with real-world labs and challenges.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <h2>Learning Paths</h2>
+
+                <p>
+                    Structured beginner-to-advanced cyber security training.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <h2>CTF Challenges</h2>
+
+                <p>
+                    Participate in Capture The Flag competitions and improve skills.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <h2>Certificates</h2>
+
+                <p>
+                    Earn certificates after completing learning paths.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Popular Courses -->
+
+    <section class="courses">
+
+        <h1>Popular Learning Paths</h1>
+
+        <div class="course-container">
+
+            <div class="course-card">
+
+                <h2>Ethical Hacking</h2>
+
+                <p>
+                    Learn penetration testing and vulnerability assessment.
+                </p>
+
+            </div>
+
+            <div class="course-card">
+
+                <h2>Web Security</h2>
+
+                <p>
+                    Master XSS, SQL Injection, CSRF and web attacks.
+                </p>
+
+            </div>
+
+            <div class="course-card">
+
+                <h2>Digital Forensics</h2>
+
+                <p>
+                    Investigate cyber attacks and analyze digital evidence.
+                </p>
+
+            </div>
+
+            <div class="course-card">
+
+                <h2>SOC Analyst</h2>
+
+                <p>
+                    Learn Blue Team operations and incident response.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Stats -->
+
+    <section class="stats">
+
+        <div class="stat-box">
+
+            <h1>50K+</h1>
+
+            <p>Students</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h1>120+</h1>
+
+            <p>Cyber Labs</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h1>300+</h1>
+
+            <p>Challenges</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h1>24/7</h1>
+
+            <p>Learning Access</p>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <h1>Start Your Cyber Security Journey Today</h1>
+
+        <p>
+
+            Join thousands of learners mastering ethical hacking and cyber defense.
+
+        </p>
+
+        <a href="/register">
+
+            <button class="start-btn">
+                Get Started
+            </button>
+
+        </a>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h2>Avigdor CyberTech</h2>
+
+        <p>
+            Modern Cyber Security Learning Platform
+        </p>
+
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,19 @@
+/* dashboard.css */
+
+.dashboard-page{
+    padding:100px;
+}
+
+.dashboard-header{
+    margin-bottom:50px;
+}
+
+.dashboard-header h1{
+    font-size:50px;
+}
+
+.rank-card{
+    background:#111111;
+    padding:30px;
+    border-radius:20px;
+}
